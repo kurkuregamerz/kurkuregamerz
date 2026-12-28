@@ -4,9 +4,8 @@ I build interactive web pages, hardware projects and other software projects.
 
 
 ### My Stack 
-![](https://skillicons.dev/icons?i=js,html,css)\
-![](https://skillicons.dev/icons?i=react,vite,electron)\
-![](https://skillicons.dev/icons?i=arduino)
+[![](https://skillicons.dev/icons?i=js,html,css,react,vite,electron,arduino&perline=3)](https://skillsicon.dev)
+
 
 ### Reach Me
 **Portfolio** - [ishankarardev.in](https://ishankarardev.in)\
