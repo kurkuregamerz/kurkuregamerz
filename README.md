@@ -2,8 +2,11 @@
 I am Ishan Karar.  I am a student, builder and developer from India. 
 I build interactive web pages, hardware projects and other software projects.
 
-### My skills 
-[![](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
+
+### My Stack 
+[![](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)\
+[![](https://skillicons.dev/icons?i=react,vite,electron)](https://skillicons.dev)\
+[![](https://skillicons.dev/icons?i=arduino)](https://skillicons.dev)
 
 ### Socials and other links
 Portfolio - [ishankarardev.in](https://ishankarardev.in)\
