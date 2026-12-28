@@ -11,7 +11,7 @@ I build interactive web pages, hardware projects and other software projects.
 **Portfolio** - [ishankarardev.in](https://ishankarardev.in)\
 **Instagram** -  [ishan.undefined](https://www.instagram.com/ishan.undefined)\
 **X.com**-  [Ishankarar2012](https://x.com/IshanKarar2012)
-
+**Threads** - [ishan.undefined](https://www.threads.com/@ishan.undefined)\
 
 🔭 **Currently working on:** [ArmWare](https://github.com/kurkuregamerz/Armware) — A interactive software for programming and controlling a robotic arm.
 
