@@ -2,11 +2,18 @@
 I am Ishan Karar.  I am a student, builder and developer from India. 
 I build interactive web pages, hardware projects and other software projects.
 
-Portfolio - ![ishankarardev.in](https://ishankarardev.in)\
-Instagram -  ![ishan.undefined](https://www.instagram.com/ishan.undefined)\
-X.com -  ![Ishankarar2012](https://x.com/IshanKarar2012)\
+### My skills 
+[![](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
+
+### Socials and other links
+Portfolio - [ishankarardev.in](https://ishankarardev.in)\
+Instagram -  [ishan.undefined](https://www.instagram.com/ishan.undefined)\
+X.com -  [Ishankarar2012](https://x.com/IshanKarar2012)
+
 
 🔭 **Currently working on:** [Armware](https://github.com/Armware) — A interactive software for programming and controlling a robotic arm.
+
+
 
 <!--
 **kurkuregamerz/kurkuregamerz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
