@@ -14,7 +14,7 @@ Instagram -  [ishan.undefined](https://www.instagram.com/ishan.undefined)\
 X.com -  [Ishankarar2012](https://x.com/IshanKarar2012)
 
 
-🔭 **Currently working on:** [ArmWare](https://github.com/Armware) — A interactive software for programming and controlling a robotic arm.
+🔭 **Currently working on:** [ArmWare](https://github.com/kurkuregamerz/Armware) — A interactive software for programming and controlling a robotic arm.
 
 
 
