@@ -4,7 +4,7 @@ I build interactive web pages, hardware projects and other software projects.
 
 
 ### My Stack 
-[![](https://skillicons.dev/icons?i=js,html,css,react,vite,electron,arduino&perline=3)](https://skillsicon.dev)
+[![](https://skillicons.dev/icons?i=js,html,css,react,vite,electron,arduino&perline=3)](https://skillicons.dev)
 
 
 ### Reach Me
